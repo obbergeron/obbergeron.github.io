@@ -1,0 +1,16 @@
+---
+title: "Media"
+---
+
+## Press coverage
+
+**Los Angeles Times** — November 13, 2026  
+[Midterms revive debate over online hate speech](https://www.latimes.com/business/story/2026-11-13/unhinged-speech-surfaces-on-facebook-after-midterm-elections). Quoted on content moderation.
+
+**UC Berkeley, Letters & Science** — July 29, 2026  
+[Does misinformation on Facebook and Instagram change what you believe?](https://ls.berkeley.edu/news/does-misinformation-facebook-and-instagram-change-what-you-believe). Coverage of our *Science Advances* paper, “Untrustworthy Sources on Facebook and Instagram in 2020: Concentrated Exposure but No Attitudinal Effects.”
+
+## Radio interviews
+
+**Radio-Canada, ICI Première — *Dans la mosaïque***  
+[Interview on the effects of the punitive system on civic engagement (in French)](https://ici.radio-canada.ca/ohdio/premiere/emissions/dans-la-mosaique/segments/rattrapage/2535673/effets-systeme-punitif-sur-implication-citoyens).
